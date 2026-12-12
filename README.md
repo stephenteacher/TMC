@@ -1,3 +1,6 @@
+No longer actively maintained, but still here to keep links alive. 
+See https://hwh.stephenteacher.com/ for current sites and updates. 
+
 # Engineering Education Resources
 
 Welcome to a collection of resources for Engineering Education.
